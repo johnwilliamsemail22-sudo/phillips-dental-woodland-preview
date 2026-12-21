@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phillips Dental — Dr. Travis Phillips in Woodland, AL</title>
+<meta name="description" content="Phillips Dental in Woodland, AL. Dr. Travis Phillips and Dr. Andrew Harris — cleanings, crowns, implants and emergency care. Call (256) 449-2448.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root{
+--bg:#e9eae6; --card:#fff; --ink:#161613; --muted:#6e6f68; --faint:#9a9b93;
+--lime:#b6e61e; --lime-dark:#8fc300; --line:#e7e7e0; --soft:#f3f4ef; --dark:#171713;
+--r:34px; --shadow:0 18px 50px rgba(20,22,16,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:110px}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1240px;margin:0 auto;padding:18px 18px 0}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow)}
+.pill-label{display:inline-flex;align-items:center;gap:7px;background:#eef0e8;color:#5c5d55;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:7px 13px;border-radius:999px}
+.pill-label::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--lime)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:15px 26px;font-weight:700;font-size:15px;text-decoration:none;transition:transform .18s ease,background .18s ease}
+.btn-lime{background:var(--lime);color:#141503}
+.btn-lime:hover{background:var(--lime-dark);transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{transform:translateY(-1px)}
+.btn .plus{font-weight:800}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+h1,h2,h3{letter-spacing:-.035em;line-height:1.02;margin:0}
+h2{font-size:clamp(30px,4.4vw,54px);font-weight:800}
+h2 .gray{color:#b7b8b0}
+.lead{color:var(--muted);font-size:16px;line-height:1.55}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+/* ===== HERO ===== */
+.hero{position:relative;overflow:hidden;background:radial-gradient(720px 460px at 82% 8%,#ffffff 0%,#eef0e9 55%,#e4e7dc 100%);min-height:640px;padding:22px 34px 30px}
+.hero-top{display:flex;align-items:center;justify-content:space-between;gap:14px;position:relative;z-index:5}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:15px;letter-spacing:-.02em}
+.brand .mark{width:34px;height:34px;border-radius:50%;background:var(--dark);color:var(--lime);display:grid;place-items:center;font-size:15px;font-weight:900}
+.brand small{display:block;font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+.hero-nav{display:flex;gap:26px;font-size:13.5px;font-weight:600;color:#3d3e37}
+.hero-nav a{text-decoration:none}
+.hero-nav a:hover{text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:3px}
+.hero-actions{display:flex;gap:9px;align-items:center}
+.btn-sm{padding:10px 18px;font-size:13px}
+.hero-grid{position:relative;z-index:4;display:grid;grid-template-columns:1.05fr .95fr;gap:10px;margin-top:54px}
+.hero-copy{max-width:560px;padding-bottom:8px}
+.hero h1{font-size:clamp(44px,6.2vw,84px);font-weight:800;margin:20px 0 16px}
+.hero-sub{font-size:17px;line-height:1.55;color:#45463f;max-width:440px;margin:0 0 26px}
+.hero-stats{display:flex;gap:44px;margin-top:38px}
+.stat b{display:block;font-size:34px;font-weight:800;letter-spacing:-.03em;color:var(--lime-dark)}
+.stat span{font-size:12.5px;color:var(--muted);font-weight:600}
+.hero-photo{position:relative;min-height:430px}
+.doctor-cut{position:absolute;right:2%;bottom:-30px;height:540px;width:auto;max-width:none;filter:drop-shadow(0 22px 28px rgba(20,22,16,.18))}
+.chip{position:absolute;z-index:6;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.82);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.9);box-shadow:0 10px 26px rgba(20,22,16,.10);border-radius:999px;padding:9px 15px 9px 10px;font-size:12px;font-weight:700;color:#33342d;max-width:230px;line-height:1.3}
+.chip .dot{flex:none;width:22px;height:22px;border-radius:50%;background:var(--lime);display:grid;place-items:center;font-size:12px;font-weight:900;color:#141503}
+.chip-news{right:38%;top:8%}
+.chip-resnik{right:-4px;bottom:128px}
+/* ===== SECTIONS ===== */
+.section{margin-top:18px;padding:52px 40px}
+.center{text-align:center}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:34px}
+.sec-head .lead{max-width:380px;margin:0}
+.arrow-row{display:flex;gap:8px;justify-content:center;margin-top:18px}
+.arrow-btn{width:42px;height:42px;border-radius:50%;border:0;background:var(--lime);font-size:18px;font-weight:800;display:grid;place-items:center;transition:transform .15s}
+.arrow-btn:hover{transform:scale(1.08)}
+.arrow-btn.alt{background:#eef0e8}
+/* problems tilted cards */
+.tilt-row{display:flex;gap:0;justify-content:center;align-items:flex-start;margin-top:38px;min-height:300px}
+.tilt-card{position:relative;width:270px;flex:none;border-radius:26px;overflow:hidden;box-shadow:0 20px 44px rgba(20,22,16,.16);text-decoration:none;background:#ddd;transition:transform .25s ease}
+.tilt-card img{width:100%;height:290px;object-fit:cover}
+.tilt-card .tlabel{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.9);backdrop-filter:blur(6px);border-radius:999px;padding:8px 14px;font-size:12.5px;font-weight:700}
+.tilt-card .tarrow{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;font-weight:800;font-size:16px;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.tilt-card:nth-child(1){transform:rotate(-6deg) translateY(26px);z-index:1}
+.tilt-card:nth-child(2){transform:rotate(2deg);z-index:3;margin-left:-36px;width:295px}
+.tilt-card:nth-child(3){transform:rotate(6deg) translateY(34px);z-index:2;margin-left:-36px}
+.tilt-card:nth-child(4){transform:rotate(-2deg) translateY(4px);z-index:1;margin-left:-36px}
+.tilt-card:nth-child(3) .tlabel{left:54px}
+.tilt-card:hover{transform:rotate(0deg) translateY(6px) scale(1.03);z-index:5}
+/* treatment glow */
+.treat{position:relative;overflow:hidden}
+.treat-grid{position:relative;display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:20px;align-items:center;margin-top:44px}
+.treat-center{position:relative;text-align:center}
+.treat-center::before{content:"";position:absolute;inset:-22% -30%;background:radial-gradient(closest-side,rgba(182,230,30,.45),rgba(182,230,30,0) 72%);z-index:0}
+.treat-center img{position:relative;z-index:1;width:min(430px,100%);margin:0 auto;border-radius:30px;box-shadow:0 24px 54px rgba(20,22,16,.15)}
+.treat-col{display:flex;flex-direction:column;gap:44px;position:relative;z-index:1}
+.tpoint{max-width:250px}
+.tpoint.right{margin-left:auto;text-align:left}
+.tpoint h3{font-size:16px;font-weight:800;display:flex;align-items:center;gap:8px;letter-spacing:-.01em}
+.tpoint h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lime);flex:none}
+.tpoint p{color:var(--muted);font-size:13.5px;line-height:1.5;margin:8px 0 6px}
+.tpoint a{font-size:13px;font-weight:700;text-decoration:none;border-bottom:2px solid var(--lime)}
+/* tabs care */
+.tabs{display:flex;gap:9px;flex-wrap:wrap;margin:26px 0 8px}
+.tab-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:12px 20px;font-weight:700;font-size:14px;transition:all .15s}
+.tab-btn:hover{border-color:#c9ccbd}
+.tab-btn[aria-selected="true"]{background:var(--dark);color:#fff;border-color:var(--dark)}
+.svc-panel{padding:26px 4px 4px;border-top:1px solid var(--line);margin-top:18px}
+.js .svc-panel:not(.active){display:none}
+.svc-panel h3{font-size:24px;font-weight:800;margin-bottom:8px}
+.svc-panel p{color:var(--muted);max-width:640px;line-height:1.55;margin:0 0 18px}
+.svc-list{display:flex;flex-wrap:wrap;gap:9px;margin:0;padding:0;list-style:none}
+.svc-list li{background:var(--soft);border-radius:999px;padding:10px 17px;font-size:13.5px;font-weight:600}
+.emergency-strip{margin-top:30px;background:var(--dark);color:#fff;border-radius:26px;padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.emergency-strip p{margin:0;font-size:17px;font-weight:700}
+.emergency-strip p span{color:#b9bab2;font-weight:500;font-size:14px;display:block;margin-top:3px}
+/* choice */
+.choice-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:8px}
+.choice-card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:24px 20px;text-align:left;transition:transform .18s,border-color .18s;text-decoration:none;width:100%}
+.choice-card:hover{transform:translateY(-4px);border-color:var(--lime-dark)}
+.choice-card .cc-icon{width:42px;height:42px;border-radius:14px;background:#eef7d2;display:grid;place-items:center;font-size:19px;font-weight:900;margin-bottom:44px}
+.choice-card h3{font-size:17px;font-weight:800;margin-bottom:7px}
+.choice-card p{color:var(--muted);font-size:13.5px;line-height:1.5;margin:0}
+.quiz-banner{margin-top:16px;background:var(--soft);border-radius:26px;padding:26px 28px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.quiz-banner h3{font-size:21px;font-weight:800}
+.quiz-banner p{color:var(--muted);font-size:14px;margin:6px 0 0;max-width:520px;line-height:1.5}
+/* team book */
+.team-controls{display:flex;align-items:center;gap:14px;margin-top:22px}
+.team-controls .count{font-weight:800;font-size:14px;min-width:52px;text-align:center}
+.team-nav-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;font-weight:800;display:grid;place-items:center;transition:all .15s}
+.team-nav-btn:hover{background:var(--dark);color:#fff}
+.team-card{background:var(--soft);border-radius:30px;padding:26px;display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:center}
+.team-card img{width:250px;height:310px;object-fit:cover;border-radius:22px;background:#ddd}
+.team-card .role{margin-bottom:14px}
+.team-card h3{font-size:clamp(26px,3vw,38px);font-weight:800;margin-bottom:12px}
+.team-card p{color:#4c4d46;line-height:1.62;font-size:15px;margin:0;max-width:600px}
+.js .teamBookWrap{height:340vh;position:relative}
+.js .teamSticky{position:sticky;top:14px}
+.js .teamStage{position:relative;height:470px}
+.js .team-card{position:absolute;inset:0;opacity:0;transform:translateY(56px) scale(.985);pointer-events:none;transition:transform .55s cubic-bezier(.22,.9,.3,1),opacity .45s ease;overflow:hidden}
+.js .team-card.active{opacity:1;transform:translateY(0) scale(1);pointer-events:auto;z-index:2}
+.js .team-card.before{transform:translateY(-90px) scale(.985)}
+.js .team-card.after{transform:translateY(90px) scale(.985)}
+.js .teamList{display:contents}
+.teamList{display:grid;gap:16px}
+/* credential strip */
+.cred{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;background:var(--soft);border-radius:26px;padding:24px 28px;margin-top:18px}
+.cred img{height:54px;width:auto}
+.cred h3{font-size:19px;font-weight:800}
+.cred p{color:var(--muted);font-size:14px;line-height:1.55;margin:6px 0 0;max-width:680px}
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1.1fr .9fr 1fr;gap:16px}
+.visit-box{background:var(--soft);border-radius:26px;padding:26px}
+.visit-box h3{font-size:18px;font-weight:800;margin-bottom:14px}
+.visit-box p,.visit-box li{color:#45463f;font-size:14.5px;line-height:1.6}
+.visit-box ul{list-style:none;margin:0;padding:0}
+.visit-box li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed #dcdccf}
+.visit-box li:last-child{border-bottom:0}
+.visit-box li b{font-weight:800}
+.form-link{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 16px;text-decoration:none;font-weight:700;font-size:14px;margin-bottom:9px;transition:border-color .15s}
+.form-link:hover{border-color:var(--lime-dark)}
+.form-link span{font-size:11px;font-weight:800;color:var(--muted);background:var(--soft);border-radius:999px;padding:4px 9px}
+/* watermark CTA */
+.cta{position:relative;overflow:hidden;text-align:center;padding:84px 40px 92px}
+.watermark{position:absolute;left:50%;transform:translateX(-50%);bottom:-38px;font-size:clamp(80px,15vw,190px);font-weight:900;letter-spacing:-.05em;color:rgba(20,22,16,.065);white-space:nowrap;pointer-events:none;line-height:1}
+.cta h2{position:relative;z-index:1}
+.cta p{position:relative;z-index:1;color:var(--muted);max-width:520px;margin:16px auto 28px;line-height:1.55}
+.cta .row{position:relative;z-index:1;display:flex;gap:11px;justify-content:center;flex-wrap:wrap}
+/* footer */
+footer{margin-top:18px;padding:34px 40px 26px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:26px;border-radius:var(--r)}
+footer h4{margin:0 0 13px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+footer a{display:block;text-decoration:none;color:#45463f;font-size:14px;padding:4px 0;font-weight:600}
+footer a:hover{text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:3px}
+footer p{color:var(--muted);font-size:13.5px;line-height:1.6;margin:0}
+.footer-bottom{grid-column:1/-1;border-top:1px solid var(--line);padding-top:16px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--faint)}
+/* sticky bar */
+.sticky-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:60;width:min(680px,calc(100% - 24px));background:var(--dark);color:#fff;border-radius:999px;padding:9px 9px 9px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px;box-shadow:0 20px 44px rgba(10,10,8,.32)}
+.sticky-bar p{margin:0;font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sticky-bar p span{color:#a9aaa1;font-weight:500}
+.sticky-bar .btn{flex:none;padding:12px 20px;font-size:14px}
+/* modals */
+.modal-overlay{position:fixed;inset:0;background:rgba(22,23,18,.52);backdrop-filter:blur(5px);z-index:100;display:none;align-items:center;justify-content:center;padding:18px}
+.modal-overlay.open{display:flex}
+.modal-card{background:#fff;border-radius:30px;width:min(560px,100%);max-height:calc(100dvh - 36px);overflow-y:auto;padding:30px 30px 26px;position:relative;box-shadow:0 30px 80px rgba(0,0,0,.3)}
+.modal-x{position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;border:0;background:var(--soft);font-size:17px;font-weight:800;display:grid;place-items:center;z-index:3}
+.modal-x:hover{background:#e7e9dc}
+.wz-progress{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:800;color:var(--muted);margin-bottom:10px}
+.wz-bar{height:7px;background:#eceee4;border-radius:99px;overflow:hidden;margin-bottom:24px}
+.wz-bar i{display:block;height:100%;background:var(--lime);border-radius:99px;width:25%;transition:width .35s ease}
+.wz-step{display:none}
+.wz-step.active{display:block;animation:wzIn .38s ease}
+@keyframes wzIn{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
+.wz-step h3{font-size:25px;font-weight:800;margin-bottom:7px}
+.wz-step .sub{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 20px}
+.choice-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.choice-btn{border:1.5px solid var(--line);background:#fff;border-radius:18px;padding:16px 15px;text-align:left;transition:all .15s;width:100%}
+.choice-btn b{display:block;font-size:15px;font-weight:800;margin-bottom:3px}
+.choice-btn span{font-size:12.5px;color:var(--muted);line-height:1.4;display:block}
+.choice-btn:hover{border-color:#b9bcab;transform:translateY(-1px)}
+.choice-btn[aria-pressed="true"]{border-color:var(--lime-dark);background:#f4fbdc;box-shadow:inset 0 0 0 1px var(--lime)}
+.wz-group-label{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:20px 0 10px}
+.wz-group-label:first-of-type{margin-top:0}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:7px}
+.field label .opt{color:var(--faint);font-weight:600}
+.field input,.field textarea,.field select{width:100%;border:1.5px solid var(--line);border-radius:15px;padding:13px 15px;font:inherit;font-size:15px;background:#fff;color:var(--ink)}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--lime-dark);outline:none;box-shadow:0 0 0 3px rgba(182,230,30,.35)}
+.wz-error{display:none;background:#fff3f0;border:1px solid #f3c9bb;color:#8a3320;border-radius:14px;padding:11px 14px;font-size:13.5px;font-weight:600;margin-bottom:14px}
+.wz-error.show{display:block}
+.wz-nav{display:flex;gap:10px;justify-content:space-between;margin-top:24px}
+.wz-nav .btn{flex:1}
+.review-box{background:var(--soft);border-radius:18px;padding:18px 20px;font-size:14.5px;line-height:1.7}
+.review-box b{font-weight:800}
+.wz-success{display:none;text-align:center;padding:16px 4px 6px}
+.wz-success.show{display:block}
+.checkwrap{width:92px;height:92px;margin:0 auto 18px;border-radius:50%;background:radial-gradient(circle,rgba(182,230,30,.5),rgba(182,230,30,.06) 70%);display:grid;place-items:center}
+.checkwrap svg{width:52px;height:52px}
+.checkwrap .tick{stroke-dasharray:60;stroke-dashoffset:60}
+.wz-success.show .tick{animation:draw .7s .15s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.wz-success h3{font-size:24px;font-weight:800;margin-bottom:8px}
+.wz-success p{color:var(--muted);line-height:1.55;font-size:14.5px;margin:0 auto 20px;max-width:400px}
+.tiny-note{font-size:12px;color:var(--faint);text-align:center;margin-top:14px}
+/* responsive */
+@media (prefers-reduced-motion:reduce){.js .teamBookWrap{height:auto}.js .teamSticky{position:static}.js .teamStage{height:auto}.js .teamList{display:grid}.js .team-card{position:static;opacity:1;transform:none;pointer-events:auto}}
+@media(max-width:1020px){
+.hero-nav{display:none}
+.tilt-card{width:230px}.tilt-card:nth-child(2){width:255px}
+.tilt-card img{height:250px}
+.choice-row{grid-template-columns:1fr 1fr}
+.visit-grid{grid-template-columns:1fr 1fr}
+footer{grid-template-columns:1fr 1fr}
+.cred{grid-template-columns:1fr;text-align:left}
+}
+@media(max-width:760px){
+body{padding-bottom:128px}
+.wrap{padding:12px 12px 0}
+.section{padding:40px 20px;border-radius:28px}
+.hero{padding:20px 20px 26px;min-height:0;border-radius:28px}
+.hero-grid{grid-template-columns:1fr;margin-top:34px}
+.hero h1{font-size:clamp(40px,12vw,58px)}
+.hero-photo{min-height:300px;margin-top:6px}
+.doctor-cut{height:330px;right:50%;transform:translateX(50%);bottom:-26px}
+.chip-news{right:auto;left:0;top:2%}
+.chip-resnik{right:0;bottom:44px}
+.hero-stats{gap:28px;margin-top:24px}
+.stat b{font-size:26px}
+.hero-actions .btn-ghost{display:none}
+.tilt-row{overflow-x:auto;justify-content:flex-start;padding:10px 6px 26px;margin:30px -20px 0}
+.tilt-card{flex:none}
+.treat-grid{grid-template-columns:1fr;gap:8px}
+.treat-col{gap:22px}
+.tpoint{max-width:none}
+.treat-center{order:-1;margin-bottom:14px}
+.choice-row{grid-template-columns:1fr 1fr;gap:10px}
+.choice-card{padding:18px 15px}
+.choice-card .cc-icon{margin-bottom:26px}
+.team-card{grid-template-columns:1fr;padding:20px;gap:16px}
+.team-card img{width:100%;height:220px}
+.js .teamStage{height:640px}
+.js .team-card{overflow-y:auto}
+.visit-grid{grid-template-columns:1fr}
+footer{grid-template-columns:1fr;padding:30px 22px 22px}
+.cta{padding:64px 22px 80px}
+.sticky-bar{bottom:10px;padding:8px 8px 8px 16px;width:calc(100% - 16px)}
+.sticky-bar p{font-size:12.5px}
+.sticky-bar p span{display:none}
+.modal-card{padding:26px 20px 22px;border-radius:26px}
+.choice-grid{grid-template-columns:1fr}
+}
+@media(max-width:420px){.choice-row{grid-template-columns:1fr 1fr}.btn{padding:14px 20px}}
+
+
+.hero-photo img.doctor-cut{position:absolute;right:0;bottom:0;width:100%;height:540px;object-fit:cover;object-position:50% 20%;border-radius:28px;max-width:none;filter:none}
+.treat-center img{width:430px;max-width:100%;height:330px;object-fit:cover;border-radius:28px}
+@media(max-width:760px){.hero-photo img.doctor-cut{height:420px;position:relative;width:100%}}
+
+</style>
+</head>
+<body id="top">
+<a href="#request" class="pill-label" style="position:absolute;left:-9999px;top:auto" onfocus="this.style.left='12px';this.style.top='12px';this.style.zIndex=200;this.style.position='fixed'">Skip to appointment request</a>
+<main class="wrap">
+<header class="card hero">
+  <div class="hero-top">
+    <a class="brand" href="#top"><span class="mark">P</span><span>Phillips Dental<small>Woodland, Alabama</small></span></a>
+    <nav class="hero-nav" aria-label="Main"><a href="#care">Care</a><a href="#team">Team</a><a href="#visit">Visit</a><a href="#request">Request</a></nav>
+    <div class="hero-actions"><button type="button" class="btn btn-ghost btn-sm" data-open-npf>New patient form</button><button type="button" class="btn btn-lime btn-sm" data-open-wizard>Book visit <span class="plus">+</span></button></div>
+  </div>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="pill-label">Family dentist · Woodland, AL</span>
+      <h1>Dr. Travis<br>Phillips</h1>
+      <p class="hero-sub">Cleanings, crowns, implants and emergency care in Woodland — with Dr. Phillips and Dr. Harris.</p>
+      <button type="button" class="btn btn-lime" data-open-wizard>Request appointment <span class="plus">+</span></button>
+      <div class="hero-stats"><div class="stat"><b>2 locations</b><span>Anniston &amp; Woodland</span></div><div class="stat"><b>Pay monthly</b><span>treatment options available</span></div></div>
+    </div>
+    <div class="hero-photo">
+      <span class="chip chip-news"><span class="dot">+</span>Book an appointment in Woodland</span>
+      <img class="doctor-cut" src="img/hero.webp" alt="Dr. Travis Phillips of Phillips Dental" width="420" height="600">
+      <span class="chip chip-resnik"><span class="dot">&#10003;</span>General to restorative care</span>
+    </div>
+  </div>
+</header>
+<section class="card section center rv" id="problems">
+  <span class="pill-label">Care</span>
+  <h2 style="margin-top:18px">What brings<br>you to us?</h2>
+  <div class="arrow-row"><button type="button" class="arrow-btn alt" data-tilt-prev aria-label="Scroll cards back">&#8592;</button><button type="button" class="arrow-btn" data-tilt-next aria-label="Scroll cards forward">&#8594;</button></div>
+  <div class="tilt-row" id="tiltRow"><button type="button" class="tilt-card" data-open-wizard data-treatment="Cleaning or exam"><img src="img/office.webp" alt="Phillips Dental in Woodland" loading="lazy"><span class="tarrow">&#8599;</span><span class="tlabel">Visit us in Woodland</span></button>
+<button type="button" class="tilt-card" data-open-wizard data-treatment="Cleaning or exam"><img src="img/travis.webp" alt="Dr. Travis Phillips" loading="lazy"><span class="tarrow">&#8599;</span><span class="tlabel">Cleaning due?</span></button>
+<button type="button" class="tilt-card" data-open-wizard data-treatment="Tooth pain or emergency"><img src="img/general.webp" alt="General dentistry care" loading="lazy"><span class="tarrow">&#8599;</span><span class="tlabel">Pain or a broken tooth</span></button>
+<button type="button" class="tilt-card" data-open-wizard data-treatment="Whitening or veneers"><img src="img/cosmetic.webp" alt="Cosmetic dentistry" loading="lazy"><span class="tarrow">&#8599;</span><span class="tlabel">Brighter smile</span></button>
+</div>
+</section>
+<section class="card section treat rv" id="treatments">
+  <span class="pill-label">Full-service care</span>
+  <h2 style="margin-top:18px">Complete care for <span class="gray">every smile</span></h2>
+  <div class="treat-grid">
+    <div class="treat-col"><div class="tpoint"><h3>General &amp; preventive</h3><p>Routine cleanings, checkups, fluoride, sealants and gum care.</p><a href="#care" data-goto-tab="0">Learn more</a></div><div class="tpoint"><h3>Restorative care</h3><p>Crowns, bridges and fillings to repair your smile.</p><a href="#care" data-goto-tab="1">Learn more</a></div></div>
+    <div class="treat-center"><img src="img/general.webp" alt="General dentistry at Phillips Dental" loading="lazy" width="430" height="330"></div>
+    <div class="treat-col"><div class="tpoint right"><h3>Implants &amp; dentures</h3><p>Implants, custom dentures and snap-on options.</p><a href="#care" data-goto-tab="2">Learn more</a></div><div class="tpoint right"><h3>Emergency care</h3><p>Same-day care when a toothache can’t wait.</p><a href="#care" data-goto-tab="3">Learn more</a></div></div>
+  </div>
+</section>
+<section class="card section rv" id="care">
+  <span class="pill-label">Care at Phillips</span>
+  <div class="sec-head" style="margin-top:18px;margin-bottom:6px"><h2>Everything your smile needs, <span class="gray">under one roof.</span></h2><p class="lead">From preventive cleanings to implants and emergency care — tap a tab to see what’s included.</p></div>
+  <div class="tabs" role="tablist" aria-label="Services"><button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="0">Preventive</button><button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="1">Restorative</button><button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="2">Dentures &amp; Implants</button><button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="3">Cosmetic</button><button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="4">Emergency &amp; Kids</button></div>
+  <div class="svc-panel active" data-panel="0" role="tabpanel"><h3>Preventive</h3><p>Preventive at Phillips Dental.</p><ul class="svc-list"><li>Routine Cleanings &amp; Checkups</li><li>Fluoride</li><li>Sealants</li><li>Gum Care</li></ul></div><div class="svc-panel" data-panel="1" role="tabpanel"><h3>Restorative</h3><p>Restorative at Phillips Dental.</p><ul class="svc-list"><li>Crowns</li><li>Bridges</li><li>Fillings</li><li>Smile Repair</li></ul></div><div class="svc-panel" data-panel="2" role="tabpanel"><h3>Dentures &amp; Implants</h3><p>Dentures &amp; Implants at Phillips Dental.</p><ul class="svc-list"><li>Custom Dentures</li><li>Dental Implants</li><li>Bone Grafts &amp; 3D Planning</li><li>Snap-On Denture Options</li></ul></div><div class="svc-panel" data-panel="3" role="tabpanel"><h3>Cosmetic</h3><p>Cosmetic at Phillips Dental.</p><ul class="svc-list"><li>Whitening</li><li>Veneers</li><li>Smile Makeovers</li></ul></div><div class="svc-panel" data-panel="4" role="tabpanel"><h3>Emergency &amp; Kids</h3><p>Emergency &amp; Kids at Phillips Dental.</p><ul class="svc-list"><li>Same-Day Emergency Care</li><li>Root Canals (Endodontics)</li><li>Gum Treatments (Periodontics)</li><li>Children’s Dentistry</li><li>Extractions (Oral Surgery)</li></ul></div>
+  <div class="emergency-strip"><p>In pain right now? Don’t wait it out.<span>Call us and we’ll help you get seen promptly.</span></p><a class="btn btn-lime" href="tel:+12564492448">Call (256) 449-2448</a></div>
+</section>
+<section class="card section rv" id="choice">
+  <span class="pill-label">When to choose care</span>
+  <div class="sec-head" style="margin-top:18px"><h2>When care can’t<br><span class="gray">wait.</span></h2><p class="lead">Not sure where to start? Pick the situation closest to yours and we&rsquo;ll take it from there.</p></div>
+  <div class="choice-row"><button type="button" class="choice-card" data-open-wizard data-treatment="Crown, implant or repair"><span class="cc-icon">+</span><h3>Missing teeth</h3><p>Implants, bridges and dentures to restore your smile.</p></button><button type="button" class="choice-card" data-open-wizard data-treatment="Tooth pain or emergency"><span class="cc-icon">!</span><h3>Pain or a broken tooth</h3><p>Same-day emergency care for toothaches and damage.</p></button><button type="button" class="choice-card" data-open-wizard data-treatment="Cleaning or exam"><span class="cc-icon">&#10003;</span><h3>Cleaning due</h3><p>Routine cleanings, checkups and fluoride to stay ahead.</p></button><button type="button" class="choice-card" data-open-wizard data-treatment="Whitening or veneers"><span class="cc-icon">&#9733;</span><h3>Dull or worn smile</h3><p>Whitening, veneers and smile makeovers.</p></button></div>
+  <div class="quiz-banner"><div><h3>Not sure what you need?</h3><p>Answer two or three quick questions and we&rsquo;ll point you to the right kind of visit.</p></div><button type="button" class="btn btn-lime" data-open-quiz>Help me decide <span class="plus">+</span></button></div>
+</section>
+<section class="card section team-sec rv" id="team">
+  <span class="pill-label">Meet the providers</span>
+  <div class="sec-head" style="margin-top:18px;margin-bottom:30px"><h2>Real people,<br><span class="gray">turning pages.</span></h2><p class="lead">Your Woodland providers — keep scrolling to meet them one by one.</p></div>
+  <div class="teamBookWrap" id="teamBookWrap"><div class="teamSticky"><div class="teamStage"><div class="teamList" id="teamList"><article class="team-card"><img src="img/travis.webp" alt="Dr. Travis Phillips" loading="lazy" width="420" height="600"><div><span class="pill-label role">Dentist</span><h3>Dr. Travis Phillips</h3><p>Dr. Travis Phillips is a provider at Phillips Dental in Woodland, serving the Woodland community with compassionate, high-quality care.</p></div></article><article class="team-card"><img src="img/andrew.webp" alt="Dr. Andrew Harris" loading="lazy" width="420" height="600"><div><span class="pill-label role">Dentist</span><h3>Dr. Andrew Harris</h3><p>Dr. Andrew Harris is a provider at Phillips Dental in Woodland, part of the team bringing comprehensive dental care to Woodland families.</p></div></article></div></div>
+  <div class="team-controls"><button type="button" class="team-nav-btn" data-team-prev aria-label="Previous team member">&#8592;</button><span class="count" id="teamCount" aria-live="polite">1 / 2</span><button type="button" class="team-nav-btn" data-team-next aria-label="Next team member">&#8594;</button></div>
+  </div></div>
+</section>
+<section class="card section rv" id="visit">
+  <span class="pill-label">Visit us</span>
+  <div class="sec-head" style="margin-top:18px"><h2>Find us <span class="gray">in Woodland.</span></h2><p class="lead">Comprehensive care in a warm, welcoming environment — minutes from downtown Woodland.</p></div>
+  <div class="visit-grid">
+    <div class="visit-box"><h3>Office</h3><p>76 County Road 64<br>Woodland, AL</p><p><a href="tel:+12564492448" style="font-weight:700">(256) 449-2448</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=76+County+Road+64%2C+Woodland%2C+AL" target="_blank" rel="noopener">Get directions</a></p></div>
+    <div class="visit-box"><h3>Providers</h3><ul><li><span>Dr. Travis Phillips</span><b>Woodland provider</b></li><li><span>Dr. Andrew Harris</span><b>Woodland provider</b></li><li><span>Locations</span><b>Anniston &amp; Woodland</b></li></ul><p style="margin-top:14px">Tell us a little — we’ll reply to confirm a time that suits you.</p></div>
+    <div class="visit-box"><h3>Pay monthly</h3><p>Split big costs into smaller monthly payments with Cherry — get treated now, pay monthly. Ask us how at your visit.</p><button type="button" class="btn btn-lime" data-open-npf style="margin-top:8px;width:100%">New patient form <span class="plus">+</span></button></div>
+  </div>
+</section>
+<section class="card section cta rv" id="request">
+  <div class="watermark" aria-hidden="true">Woodland</div>
+  <span class="pill-label">Request a visit</span>
+  <h2 style="margin-top:20px">Ready when<br>you are.</h2>
+  <p>Tell us what brings you in and when suits you — we&rsquo;ll take care of the rest. Prefer to talk? Call us anytime during office hours.</p>
+  <div class="row"><button type="button" class="btn btn-lime" data-open-wizard>Request appointment <span class="plus">+</span></button><a class="btn btn-ghost" href="tel:+12564492448">Call (256) 449-2448</a></div>
+</section>
+<footer class="card">
+  <div><a class="brand" href="#top" style="margin-bottom:12px"><span class="mark">P</span><span>Phillips Dental<small>Woodland, Alabama</small></span></a><p>Healthy smiles begin in Anniston and Woodland.<br>76 County Road 64, Woodland, AL</p><button type="button" class="btn btn-lime btn-sm" data-open-npf style="margin-top:16px">New patient form <span class="plus">+</span></button></div>
+  <div><h4>Explore</h4><a href="#top">Welcome</a><a href="#care">Care</a><a href="#team">Team</a><a href="#visit">Visit</a><a href="#request">Request a visit</a><a href="#" data-open-quiz>Not sure what you need?</a></div>
+  <div><h4>Contact</h4><a href="tel:+12564492448">(256) 449-2448</a><a href="https://www.google.com/maps/search/?api=1&amp;query=76+County+Road+64%2C+Woodland%2C+AL" target="_blank" rel="noopener">Get directions</a></div>
+  <div><h4>Hours</h4><p>Tell us a little — we’ll reply to confirm a time that suits you.</p></div>
+  <div class="footer-bottom"><span>&copy; Phillips Dental, Woodland, AL</span></div>
+</footer>
+</main>
+<div class="sticky-bar"><p>Questions? Call <a href="tel:+12564492448" style="color:#fff;text-decoration:none">(256) 449-2448</a></p><button type="button" class="btn btn-lime" data-open-wizard>Book a visit <span class="plus">+</span></button></div>
+<div class="modal-overlay" id="wizardModal"><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="wzTitle"><button type="button" class="modal-x" data-close-modal aria-label="Close">&times;</button>
+<div id="wzMain"><div class="wz-progress"><span id="wzStepText">Step 1 of 4</span><span>Phillips Dental</span></div><div class="wz-bar"><i id="wzBarFill"></i></div><div class="wz-error" id="wzError" role="alert"></div>
+<section class="wz-step active" data-step="0"><h3 id="wzTitle">What brings you in?</h3><p class="sub">Pick the closest one — you can tell us more later.</p><div class="choice-grid"><button type="button" class="choice-btn" data-group="reason" data-value="Tooth pain or emergency" aria-pressed="false"><b>Tooth pain or emergency</b><span>Toothache, chip, lost crown or trauma</span></button><button type="button" class="choice-btn" data-group="reason" data-value="Cleaning or exam" aria-pressed="false"><b>Cleaning or exam</b><span>Routine visit, overdue for a clean</span></button><button type="button" class="choice-btn" data-group="reason" data-value="Crown, implant or repair" aria-pressed="false"><b>Crown, implant or repair</b><span>Missing, broken or worn-out tooth</span></button><button type="button" class="choice-btn" data-group="reason" data-value="Whitening or veneers" aria-pressed="false"><b>Whitening or veneers</b><span>Wanting a brighter smile</span></button><button type="button" class="choice-btn" data-group="reason" data-value="Dentures" aria-pressed="false"><b>Dentures</b><span>Full, partial or implant-supported</span></button><button type="button" class="choice-btn" data-group="reason" data-value="Something else" aria-pressed="false"><b>Something else</b><span>Not sure yet — that’s fine</span></button></div></section>
+<section class="wz-step" data-step="1"><h3>A couple of visit details</h3><p class="sub">Tell us a little — we’ll reply to confirm a time that suits you.</p><p class="wz-group-label">Are you new to Phillips Dental?</p><div class="choice-grid"><button type="button" class="choice-btn" data-group="newvisit" data-value="I&#39;m new here" aria-pressed="false"><b>I&rsquo;m new here</b><span>First visit with us</span></button><button type="button" class="choice-btn" data-group="newvisit" data-value="I&#39;ve been before" aria-pressed="false"><b>I&rsquo;ve been before</b><span>Returning patient</span></button></div><p class="wz-group-label">Preferred timing</p><div class="choice-grid"><button type="button" class="choice-btn" data-group="timing" data-value="Morning" aria-pressed="false"><b>Morning</b><span>Earlier in the day</span></button><button type="button" class="choice-btn" data-group="timing" data-value="Afternoon" aria-pressed="false"><b>Afternoon</b><span>Later in the day</span></button><button type="button" class="choice-btn" data-group="timing" data-value="First available" aria-pressed="false"><b>First available</b><span>Soonest opening</span></button><button type="button" class="choice-btn" data-group="timing" data-value="Not sure yet" aria-pressed="false"><b>Not sure yet</b><span>We&rsquo;ll figure it out together</span></button></div></section>
+<section class="wz-step" data-step="2"><h3>How do we reach you?</h3><p class="sub">Name and email so we can reply. Phone is optional — leave it blank if you&rsquo;d rather just use email.</p><div class="field"><label for="wzName">Full name</label><input id="wzName" type="text" autocomplete="name" placeholder="Your name"></div><div class="field"><label for="wzEmail">Email</label><input id="wzEmail" type="email" autocomplete="email" placeholder="you@example.com"></div><div class="field"><label for="wzPhone">Phone <span class="opt">(optional)</span></label><input id="wzPhone" type="tel" autocomplete="tel" placeholder="Only if you&rsquo;d like a call"></div><div class="field"><label for="wzNotes">Anything we should know? <span class="opt">(optional)</span></label><textarea id="wzNotes" rows="3" placeholder="Symptoms, questions, insurance — anything helpful"></textarea></div></section>
+<section class="wz-step" data-step="3"><h3>Here&rsquo;s your request</h3><p class="sub">Give it a quick check, then send.</p><div class="review-box" id="wzReview"></div></section>
+<div class="wz-nav" id="wzNav"><button type="button" class="btn btn-ghost" id="wzBack" style="display:none">Back</button><button type="button" class="btn btn-lime" id="wzNext">Continue <span class="plus">+</span></button></div><p class="tiny-note">Mockup preview — nothing is sent anywhere.</p></div>
+<div class="wz-success" id="wzSuccess"><div class="checkwrap"><svg viewBox="0 0 52 52" aria-hidden="true"><path class="tick" d="M14 27l8 8 16-18" fill="none" stroke="#8fc300" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3 id="wzSuccessTitle">Thanks!</h3><p id="wzSuccessText"></p><a class="btn btn-lime" href="tel:+12564492448">Call (256) 449-2448</a><button type="button" class="btn btn-ghost" data-close-modal>Done</button><p class="tiny-note">Mockup preview — nothing was sent to Phillips Dental.</p></div>
+</div></div>
+<div class="modal-overlay" id="npfModal"><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="npfTitle"><button type="button" class="modal-x" data-close-modal aria-label="Close">&times;</button>
+<div id="npfMain"><span class="pill-label">New patients</span><h3 id="npfTitle" style="font-size:26px;font-weight:800;margin:16px 0 7px">New patient form</h3><p style="color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 20px">A quick head start before your first visit. Phone is optional.</p><div class="wz-error" id="npfError" role="alert"></div>
+<form id="npfForm" novalidate><div class="field"><label for="npfName">Full name</label><input id="npfName" type="text" autocomplete="name" required></div><div class="field"><label for="npfPhone">Phone <span class="opt">(optional)</span></label><input id="npfPhone" type="tel" autocomplete="tel"></div><div class="field"><label for="npfDob">Date of birth</label><input id="npfDob" type="date"></div><div class="field"><label for="npfInsurance">Insurance</label><select id="npfInsurance"><option value="">Choose one&hellip;</option><option>I have insurance</option><option>No insurance</option><option>Not sure yet</option></select></div><div class="field"><label for="npfHealth">Health questions <span class="opt">(optional)</span></label><textarea id="npfHealth" rows="3" placeholder="Medications, conditions, allergies, dental anxiety — anything we should know"></textarea></div><button type="submit" class="btn btn-lime" style="width:100%">Submit form <span class="plus">+</span></button></form><p class="tiny-note">Mockup preview — nothing is sent anywhere.</p></div>
+<div class="wz-success" id="npfSuccess"><div class="checkwrap"><svg viewBox="0 0 52 52" aria-hidden="true"><path class="tick" d="M14 27l8 8 16-18" fill="none" stroke="#8fc300" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3 id="npfSuccessTitle">You&rsquo;re all set!</h3><p id="npfSuccessText"></p><a class="btn btn-lime" href="tel:+12564492448">Call (256) 449-2448</a><button type="button" class="btn btn-ghost" data-close-modal>Done</button><p class="tiny-note">Mockup preview — nothing was sent to Phillips Dental.</p></div>
+</div></div>
+<div class="modal-overlay" id="quizModal"><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="qzTitle0"><button type="button" class="modal-x" data-close-modal aria-label="Close">&times;</button>
+<div id="qzMain"><div class="wz-progress"><span id="qzStepText">Question 1 of 3</span><span>Help me decide</span></div><div class="wz-bar"><i id="qzBarFill"></i></div><div class="wz-error" id="qzError" role="alert"></div>
+<section class="wz-step active" data-qstep="0"><h3 id="qzTitle0">What best describes your visit?</h3><p class="sub">Pick the closest match.</p><div class="choice-grid"><button type="button" class="choice-btn" data-qgroup="q1" data-value="pain" aria-pressed="false"><b>It hurts / something broke</b><span>Pain, chip, lost crown or trauma</span></button><button type="button" class="choice-btn" data-qgroup="q1" data-value="missing" aria-pressed="false"><b>Missing tooth or teeth</b><span>Gaps you’d like filled</span></button><button type="button" class="choice-btn" data-qgroup="q1" data-value="cleaning" aria-pressed="false"><b>Cleaning or checkup due</b><span>Time for a routine visit</span></button><button type="button" class="choice-btn" data-qgroup="q1" data-value="brighter" aria-pressed="false"><b>Brighter smile</b><span>Whitening or veneers</span></button></div></section>
+<section class="wz-step" data-qstep="1"><h3>How soon would you like to be seen?</h3><p class="sub">Tell us a little — we’ll reply to confirm a time that suits you.</p><div class="choice-grid"><button type="button" class="choice-btn" data-qgroup="q2" data-value="rightaway" aria-pressed="false"><b>Right away</b><span>As soon as possible</span></button><button type="button" class="choice-btn" data-qgroup="q2" data-value="month" aria-pressed="false"><b>This month</b><span>At the next opening that suits</span></button><button type="button" class="choice-btn" data-qgroup="q2" data-value="norush" aria-pressed="false"><b>No rush</b><span>Whenever works</span></button></div></section>
+<section class="wz-step" data-qstep="2"><h3>Have you visited Phillips Dental before?</h3><p class="sub">Helps us point you to the right next step.</p><div class="choice-grid"><button type="button" class="choice-btn" data-qgroup="q3" data-value="new" aria-pressed="false"><b>I&rsquo;m new here</b><span>First visit</span></button><button type="button" class="choice-btn" data-qgroup="q3" data-value="before" aria-pressed="false"><b>I&rsquo;ve been before</b><span>Returning patient</span></button><button type="button" class="choice-btn" data-qgroup="q3" data-value="notsure" aria-pressed="false"><b>Not sure</b><span>No worries either way</span></button></div></section>
+<section class="wz-step" data-qstep="3"><span class="pill-label">Suggested visit</span><h3 id="qzResultTitle" style="margin-top:16px">Suggested visit</h3><p class="sub" id="qzResultText"></p><div class="wz-nav" style="margin-top:8px"><a class="btn btn-ghost" href="tel:+12564492448">Call (256) 449-2448</a><button type="button" class="btn btn-lime" id="qzBookBtn">Book this visit <span class="plus">+</span></button></div></section>
+<div class="wz-nav" id="qzNav"><button type="button" class="btn btn-ghost" id="qzBack" style="display:none">Back</button><button type="button" class="btn btn-lime" id="qzNext">Continue <span class="plus">+</span></button></div><p class="tiny-note">Mockup preview — nothing is sent anywhere.</p></div>
+</div></div>
+<script>
+(function(){
+"use strict";
+var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function $(sel,root){return (root||document).querySelector(sel);}
+function $$(sel,root){return Array.prototype.slice.call((root||document).querySelectorAll(sel));}
+
+/* reveal on scroll (content is visible without JS; .js-gated) */
+var rvEls = $$(".rv");
+if ("IntersectionObserver" in window && !reduced){
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target);} });
+  },{threshold:0.08});
+  rvEls.forEach(function(el){ io.observe(el); });
+} else {
+  rvEls.forEach(function(el){ el.classList.add("in"); });
+}
+
+/* care tabs */
+function activateTab(i){
+  $$(".tab-btn").forEach(function(b){ b.setAttribute("aria-selected", String(Number(b.getAttribute("data-tab"))===i)); });
+  $$(".svc-panel").forEach(function(p){ p.classList.toggle("active", Number(p.getAttribute("data-panel"))===i); });
+}
+$$(".tab-btn").forEach(function(b){
+  b.addEventListener("click", function(){ activateTab(Number(b.getAttribute("data-tab"))); });
+});
+$$("[data-goto-tab]").forEach(function(a){
+  a.addEventListener("click", function(e){
+    e.preventDefault();
+    activateTab(Number(a.getAttribute("data-goto-tab")));
+    var care = $("#care");
+    if(care){ care.scrollIntoView({behavior: reduced ? "auto" : "smooth", block:"start"}); }
+  });
+});
+
+/* tilt row arrows */
+var tiltRow = $("#tiltRow");
+$$("[data-tilt-prev]").forEach(function(b){ b.addEventListener("click", function(){ if(tiltRow){ tiltRow.scrollBy({left:-320, behavior: reduced ? "auto" : "smooth"}); } }); });
+$$("[data-tilt-next]").forEach(function(b){ b.addEventListener("click", function(){ if(tiltRow){ tiltRow.scrollBy({left:320, behavior: reduced ? "auto" : "smooth"}); } }); });
+
+/* team vertical book */
+var teamWrap = $("#teamBookWrap");
+var teamCards = $$("#teamList .team-card");
+var teamCount = $("#teamCount");
+var teamIdx = -1;
+function setTeamIdx(i){
+  i = Math.max(0, Math.min(teamCards.length-1, i));
+  if(i === teamIdx) return;
+  teamIdx = i;
+  teamCards.forEach(function(card, k){
+    card.classList.toggle("active", k===i);
+    card.classList.toggle("before", k<i);
+    card.classList.toggle("after", k>i);
+  });
+  if(teamCount){ teamCount.textContent = (i+1) + " / " + teamCards.length; }
+}
+function teamDist(){
+  var sticky = teamWrap ? $(".teamSticky", teamWrap) : null;
+  return Math.max(1, teamWrap.offsetHeight - (sticky ? sticky.offsetHeight : window.innerHeight));
+}
+function teamFromScroll(){
+  if(!teamWrap) return;
+  var traveled = -teamWrap.getBoundingClientRect().top;
+  var p = Math.max(0, Math.min(1, traveled / teamDist()));
+  setTeamIdx(Math.min(teamCards.length-1, Math.floor(p * teamCards.length)));
+}
+function teamGoTo(i){
+  if(!teamWrap) return;
+  i = Math.max(0, Math.min(teamCards.length-1, i));
+  var top = window.scrollY + teamWrap.getBoundingClientRect().top;
+  var target = top + ((i + 0.5) / teamCards.length) * teamDist();
+  window.scrollTo({top: target, behavior: reduced ? "auto" : "smooth"});
+}
+if(teamWrap && teamCards.length && !reduced){
+  setTeamIdx(0);
+  var ticking = false;
+  window.addEventListener("scroll", function(){
+    if(ticking) return; ticking = true;
+    window.requestAnimationFrame(function(){ teamFromScroll(); ticking = false; });
+  }, {passive:true});
+  teamFromScroll();
+  $$("[data-team-prev]").forEach(function(b){ b.addEventListener("click", function(){ teamGoTo(teamIdx - 1); }); });
+  $$("[data-team-next]").forEach(function(b){ b.addEventListener("click", function(){ teamGoTo(teamIdx + 1); }); });
+}
+
+/* modals */
+var lastOpener = null;
+function openModal(id, opener){
+  var ov = document.getElementById(id);
+  if(!ov) return;
+  ov.classList.add("open");
+  document.body.style.overflow = "hidden";
+  lastOpener = opener || null;
+  var x = $(".modal-x", ov);
+  if(x){ x.focus({preventScroll:true}); }
+}
+function closeModal(ov){
+  if(!ov) return;
+  ov.classList.remove("open");
+  document.body.style.overflow = "";
+  if(lastOpener && document.contains(lastOpener)){ try{ lastOpener.focus({preventScroll:true}); }catch(e){} }
+  lastOpener = null;
+}
+$$(".modal-overlay").forEach(function(ov){
+  ov.addEventListener("click", function(e){ if(e.target === ov){ closeModal(ov); } });
+});
+document.addEventListener("keydown", function(e){
+  if(e.key === "Escape"){ $$(".modal-overlay.open").forEach(closeModal); }
+});
+$$("[data-close-modal]").forEach(function(b){
+  b.addEventListener("click", function(){ closeModal(b.closest(".modal-overlay")); });
+});
+
+/* choice groups (wizard + quiz single-select) */
+function wireChoiceGroup(btn, store){
+  btn.addEventListener("click", function(){
+    var group = btn.getAttribute("data-group") || btn.getAttribute("data-qgroup");
+    var root = btn.closest(".modal-card");
+    $$('[data-group="'+group+'"], [data-qgroup="'+group+'"]', root).forEach(function(o){ o.setAttribute("aria-pressed","false"); });
+    btn.setAttribute("aria-pressed","true");
+    store[group] = btn.getAttribute("data-value");
+  });
+}
+function clearGroup(root, attr, group){
+  $$("["+attr+'="'+group+'"]', root).forEach(function(o){ o.setAttribute("aria-pressed","false"); });
+}
+
+/* wizard */
+var wzState = {};
+var wzStep = 0;
+var wzError = $("#wzError"), wzBack = $("#wzBack"), wzNext = $("#wzNext");
+$$('#wizardModal .choice-btn[data-group]').forEach(function(b){ wireChoiceGroup(b, wzState); });
+function wzShowError(msg){ if(wzError){ wzError.textContent = msg; wzError.classList.add("show"); } }
+function wzHideError(){ if(wzError){ wzError.classList.remove("show"); } }
+function selectReason(value){
+  var found = false;
+  $$('#wizardModal .choice-btn[data-group="reason"]').forEach(function(b){
+    var on = b.getAttribute("data-value") === value;
+    b.setAttribute("aria-pressed", String(on));
+    if(on){ found = true; wzState.reason = value; }
+  });
+  return found;
+}
+function wzShowStep(n){
+  wzStep = n;
+  $$("#wizardModal .wz-step").forEach(function(s){
+    var on = Number(s.getAttribute("data-step")) === n;
+    s.classList.remove("active");
+    if(on){ void s.offsetWidth; s.classList.add("active"); }
+  });
+  $("#wzStepText").textContent = "Step " + (n+1) + " of 4";
+  $("#wzBarFill").style.width = ((n+1)/4*100) + "%";
+  wzBack.style.display = n === 0 ? "none" : "";
+  wzNext.innerHTML = n === 3 ? 'Send request <span class="plus">+</span>' : 'Continue <span class="plus">+</span>';
+  if(n === 3){ renderReview(); }
+}
+function renderReview(){
+  var name = $("#wzName").value.trim();
+  var email = $("#wzEmail").value.trim();
+  var phone = $("#wzPhone").value.trim();
+  var notes = $("#wzNotes").value.trim();
+  $("#wzReview").innerHTML =
+    "<b>Visit:</b> " + esc(wzState.reason || "—") + "<br>" +
+    "<b>Patient:</b> " + esc(wzState.newvisit || "—") + " · <b>Timing:</b> " + esc(wzState.timing || "—") + "<br>" +
+    "<b>Name:</b> " + esc(name || "—") + "<br>" +
+    "<b>Email:</b> " + esc(email || "—") + "<br>" +
+    "<b>Phone:</b> " + esc(phone || "Not provided (optional)") + "<br>" +
+    "<b>Notes:</b> " + esc(notes || "—");
+}
+function wzValidate(n){
+  if(n === 0){ if(!wzState.reason){ wzShowError("Pick the closest option to continue."); return false; } }
+  if(n === 1){ if(!wzState.newvisit || !wzState.timing){ wzShowError("Choose both options to continue."); return false; } }
+  if(n === 2){
+    var name = $("#wzName").value.trim();
+    var email = $("#wzEmail").value.trim();
+    if(!name){ wzShowError("Please add your name so we know what to call you."); $("#wzName").focus(); return false; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ wzShowError("Please add a valid email so we can reply. Phone stays optional."); $("#wzEmail").focus(); return false; }
+  }
+  return true;
+}
+function openWizard(treatment, opener){
+  $("#wzMain").style.display = "";
+  $("#wzSuccess").classList.remove("show");
+  wzHideError();
+  if(treatment){ selectReason(treatment); }
+  wzShowStep(0);
+  openModal("wizardModal", opener);
+}
+wzBack.addEventListener("click", function(){ wzHideError(); wzShowStep(Math.max(0, wzStep-1)); });
+wzNext.addEventListener("click", function(){
+  wzHideError();
+  if(wzStep < 3){
+    if(!wzValidate(wzStep)) return;
+    wzShowStep(wzStep + 1);
+  } else {
+    if(!wzValidate(2)) { wzShowStep(2); return; }
+    var first = ($("#wzName").value.trim().split(/\s+/)[0]) || "there";
+    $("#wzSuccessTitle").textContent = "Thanks, " + first + "!";
+    $("#wzSuccessText").textContent = "Your request (" + (wzState.reason || "visit") + ", " + (wzState.timing || "timing to confirm") + ") is ready. This preview sends nothing — call us at (256) 449-2448 and we\u2019ll get you booked, Mon\u2013Thu 9am\u20135pm.";
+    $("#wzMain").style.display = "none";
+    $("#wzSuccess").classList.add("show");
+  }
+});
+$$("[data-open-wizard]").forEach(function(el){
+  el.addEventListener("click", function(e){ e.preventDefault(); openWizard(el.getAttribute("data-treatment"), el); });
+});
+
+/* new patient form */
+var npfForm = $("#npfForm");
+$$("[data-open-npf]").forEach(function(el){
+  el.addEventListener("click", function(e){
+    e.preventDefault();
+    $("#npfMain").style.display = "";
+    $("#npfSuccess").classList.remove("show");
+    $("#npfError").classList.remove("show");
+    openModal("npfModal", el);
+  });
+});
+npfForm.addEventListener("submit", function(e){
+  e.preventDefault();
+  var name = $("#npfName").value.trim();
+  var err = $("#npfError");
+  if(!name){ err.textContent = "Please add your full name to continue."; err.classList.add("show"); $("#npfName").focus(); return; }
+  err.classList.remove("show");
+  var ins = $("#npfInsurance").value;
+  var first = name.split(/\s+/)[0];
+  $("#npfSuccessTitle").textContent = "Thanks, " + first + "!";
+  $("#npfSuccessText").textContent = "Your new patient details are ready" + (ins ? " (" + ins + ")" : "") + ". This preview sends nothing — bring the completed forms to your visit, or call us at (256) 449-2448 to get scheduled.";
+  $("#npfMain").style.display = "none";
+  $("#npfSuccess").classList.add("show");
+});
+
+/* quiz */
+var qzState = {};
+var qzStep = 0;
+var qzBack = $("#qzBack"), qzNext = $("#qzNext");
+$$('#quizModal .choice-btn[data-qgroup]').forEach(function(b){ wireChoiceGroup(b, qzState); });
+var qzMap = {"pain": {"title": "Emergency care", "text": "It sounds like you need prompt care. Call us and we’ll help you get seen quickly.", "treatment": "Tooth pain or emergency"}, "missing": {"title": "Implant or denture consult", "text": "We can talk through implants, custom dentures and snap-on options — and what fits your smile and budget.", "treatment": "Crown, implant or repair"}, "cleaning": {"title": "Preventive exam & cleaning", "text": "A routine cleaning and checkup, with fluoride and sealants as needed to keep your smile healthy.", "treatment": "Cleaning or exam"}, "brighter": {"title": "Cosmetic dentistry — whitening or veneers", "text": "Whitening, veneers and smile makeovers can brighten a dull or worn smile. Book a visit and we’ll walk through your options.", "treatment": "Whitening or veneers"}};
+function qzShowError(msg){ var e = $("#qzError"); e.textContent = msg; e.classList.add("show"); }
+function qzHideError(){ $("#qzError").classList.remove("show"); }
+function qzShowStep(n){
+  qzStep = n;
+  $$("#quizModal .wz-step").forEach(function(s){
+    var on = Number(s.getAttribute("data-qstep")) === n;
+    s.classList.remove("active");
+    if(on){ void s.offsetWidth; s.classList.add("active"); }
+  });
+  var nav = $("#qzNav");
+  if(n < 3){
+    $("#qzStepText").textContent = "Question " + (n+1) + " of 3";
+    $("#qzBarFill").style.width = ((n+1)/3*100) + "%";
+    qzBack.style.display = n === 0 ? "none" : "";
+    qzNext.innerHTML = n === 2 ? 'See my suggestion <span class="plus">+</span>' : 'Continue <span class="plus">+</span>';
+    nav.style.display = "";
+  } else {
+    $("#qzStepText").textContent = "Your suggestion";
+    $("#qzBarFill").style.width = "100%";
+    nav.style.display = "none";
+    var r = qzMap[qzState.q1] || qzMap.cleaning;
+    $("#qzResultTitle").textContent = r.title;
+    $("#qzResultText").textContent = r.text;
+  }
+}
+function openQuiz(opener){
+  Object.keys(qzState).forEach(function(k){ delete qzState[k]; });
+  $$('#quizModal .choice-btn[data-qgroup]').forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+  qzHideError();
+  qzShowStep(0);
+  openModal("quizModal", opener);
+}
+qzBack.addEventListener("click", function(){ qzHideError(); qzShowStep(Math.max(0, qzStep-1)); });
+qzNext.addEventListener("click", function(){
+  qzHideError();
+  var group = ["q1","q2","q3"][qzStep];
+  if(qzStep < 3 && !qzState[group]){ qzShowError("Pick one option to continue."); return; }
+  qzShowStep(Math.min(3, qzStep + 1));
+});
+$("#qzBookBtn").addEventListener("click", function(){
+  var r = qzMap[qzState.q1] || qzMap.cleaning;
+  closeModal($("#quizModal"));
+  openWizard(r.treatment, null);
+});
+$$("[data-open-quiz]").forEach(function(el){
+  el.addEventListener("click", function(e){ e.preventDefault(); openQuiz(el); });
+});
+})();
+</script>
+</body>
+</html>
