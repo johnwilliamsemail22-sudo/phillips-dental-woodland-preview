@@ -583,7 +583,7 @@ wzNext.addEventListener("click", function(){
     if(!wzValidate(2)) { wzShowStep(2); return; }
     var first = ($("#wzName").value.trim().split(/\s+/)[0]) || "there";
     $("#wzSuccessTitle").textContent = "Thanks, " + first + "!";
-    $("#wzSuccessText").textContent = "Your request (" + (wzState.reason || "visit") + ", " + (wzState.timing || "timing to confirm") + ") is ready. This preview sends nothing — call us at (256) 449-2448 and we\u2019ll get you booked, Mon\u2013Thu 9am\u20135pm.";
+    $("#wzSuccessText").textContent = "Your request (" + (wzState.reason || "visit") + ", " + (wzState.timing || "timing to confirm") + ") is ready. This preview sends nothing — call us at (256) 449-2448 and we\u2019ll get you booked, call us to confirm hours.";
     $("#wzMain").style.display = "none";
     $("#wzSuccess").classList.add("show");
   }
